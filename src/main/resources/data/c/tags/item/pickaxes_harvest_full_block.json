@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_pickaxe",
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_pickaxe",
+    "techreborn:ruby_pickaxe",
+    "techreborn:peridot_pickaxe",
+    "techreborn:sapphire_pickaxe",
+    "techreborn:bronze_pickaxe",
+    "techreborn:basic_drill",
+    "techreborn:advanced_drill",
+    "techreborn:industrial_drill",
+    "techreborn:omni_tool",
+    "cryptech:copper_pickaxe"
+  ]
+}

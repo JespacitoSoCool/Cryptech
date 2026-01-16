@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "cryptech:block/bleed_slab"
+    },
+    "type=double": {
+      "model": "cryptech:block/bleed_planks"
+    },
+    "type=top": {
+      "model": "cryptech:block/bleed_slab_top"
+    }
+  }
+}

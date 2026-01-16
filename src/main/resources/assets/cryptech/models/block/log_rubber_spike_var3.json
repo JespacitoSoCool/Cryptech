@@ -1,0 +1,7 @@
+{
+	"parent": "sturdy_trees:block/parent/cube_spike_var3",
+	"textures": {
+		"end": "cryptech:block/log_rubber_stripped_top",
+		"side": "cryptech:block/log_rubber_stripped_side"
+	}
+}

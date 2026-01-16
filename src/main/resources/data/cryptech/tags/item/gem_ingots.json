@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cryptech:ruby_ingot",
+    "cryptech:sapphire_ingot",
+    "cryptech:peridot_ingot"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:stick" },
+    { "tag": "cryptech:string_variants" },
+    { "item": "minecraft:flint" }
+  ],
+  "result": {
+    "item": "cryptech:flint_shovel",
+    "count": 1
+  }
+}

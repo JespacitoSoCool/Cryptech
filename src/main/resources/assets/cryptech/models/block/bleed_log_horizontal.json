@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "cryptech:block/bleed_log_top",
+    "side": "cryptech:block/bleed_log_side"
+  }
+}

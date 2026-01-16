@@ -1,0 +1,14 @@
+{
+  "type": "bwt:kiln",
+  "category": "misc",
+  "cookingTime": 1,
+  "drops": [
+    {
+      "count": 9,
+      "id": "techreborn:silver_ingot"
+    }
+  ],
+  "ingredient": {
+    "block": "techreborn:raw_silver_storage_block"
+  }
+}

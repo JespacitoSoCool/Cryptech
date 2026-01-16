@@ -1,0 +1,13 @@
+{
+  "type": "self_sustainable:oven_cooking",
+  "category": "misc",
+  "cookingTime": 12800,
+  "experience": 0.25,
+  "ingredient": {
+    "item": "minecraft:raw_iron"
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:iron_nugget"
+  }
+}

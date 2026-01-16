@@ -1,0 +1,14 @@
+{
+  "type": "bwt:kiln",
+  "category": "misc",
+  "cookingTime": 1,
+  "drops": [
+    {
+      "count": 9,
+      "id": "techreborn:iridium_ingot"
+    }
+  ],
+  "ingredient": {
+    "block": "techreborn:raw_iridium_storage_block"
+  }
+}

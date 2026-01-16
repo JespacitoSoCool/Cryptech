@@ -1,0 +1,185 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+        {
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "count": {
+                                "max": 7,
+                                "min": 1
+                            },
+                            "function": "minecraft:set_count"
+                        }
+                    ],
+                    "name": "minecraft:snow_block",
+                    "weight": 5
+                },
+                {
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "count": {
+                                "max": 12,
+                                "min": 3
+                            },
+                            "function": "minecraft:set_count"
+                        }
+                    ],
+                    "name": "minecraft:packed_ice",
+                    "weight": 3
+                },
+                {
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "count": {
+                                "max": 7,
+                                "min": 3
+                            },
+                            "function": "minecraft:set_count"
+                        }
+                    ],
+                    "name": "minecraft:blue_ice",
+                    "weight": 4
+                },
+                {
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "count": {
+                                "max": 6,
+                                "min": 2
+                            },
+                            "function": "minecraft:set_count"
+                        }
+                    ],
+                    "name": "minecraft:snowball",
+                    "weight": 5
+                }
+            ],
+            "rolls": 3
+        },
+        {
+            "conditions": [
+                {
+                    "chance": 0.5,
+                    "condition": "minecraft:random_chance"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:tag",
+                    "expand": true,
+                    "functions": [
+                        {
+                            "conditions": [
+                                {
+                                    "chance": 0.65,
+                                    "condition": "minecraft:random_chance"
+                                }
+                            ],
+                            "function": "minecraft:enchant_with_levels",
+                            "levels": {
+                                "max": 22,
+                                "min": 10
+                            },
+                            "options": "#minecraft:on_random_loot"
+                        },
+                        {
+                            "damage": {
+                                "max": 1,
+                                "min": 0.5
+                            },
+                            "function": "minecraft:set_damage"
+                        }
+                    ],
+                    "name": "terralith:spire/rare_tools"
+                }
+            ],
+            "rolls": 1
+        },
+        {
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "conditions": [
+                        {
+                            "chance": 0.2,
+                            "condition": "minecraft:random_chance"
+                        }
+                    ],
+                    "functions": [
+                        {
+                            "function": "minecraft:enchant_randomly",
+                            "options": "#minecraft:non_treasure"
+                        }
+                    ],
+                    "name": "minecraft:book"
+                },
+                {
+                    "type": "minecraft:item",
+                    "conditions": [
+                        {
+                            "chance": 0.2,
+                            "condition": "minecraft:random_chance"
+                        }
+                    ],
+                    "functions": [
+                        {
+                            "function": "minecraft:enchant_with_levels",
+                            "levels": {
+                                "max": 22,
+                                "min": 1
+                            },
+                            "options": "#minecraft:non_treasure"
+                        }
+                    ],
+                    "name": "minecraft:book"
+                }
+            ],
+            "rolls": 3
+        },
+        {
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:diamond",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:gold_ingot",
+                    "weight": 3
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "cryptech:ruby_ingot"
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "cryptech:sapphire_ingot"
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "cryptech:peridot_ingot"
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "techreborn:tin_ingot"
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "techreborn:silver_ingot"
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "oritech:nickel_ingot"
+                }
+            ],
+            "rolls": 1
+        }
+    ]
+}

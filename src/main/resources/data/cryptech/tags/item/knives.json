@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "cryptech:copper_knife",
+    "cryptech:iron_knife",
+    "cryptech:gold_knife",
+    "cryptech:ruby_knife",
+    "cryptech:sapphire_knife",
+    "cryptech:peridot_knife",
+    "cryptech:bronze_knife"
+  ]
+}

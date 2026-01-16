@@ -1,0 +1,23 @@
+{
+  "type": "btwr_sl:crafting_shapeless_extended",
+  "additional_drops": [
+    {
+      "count": 2,
+      "id": "sturdy_trees:dust_saw"
+    }
+  ],
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:axes_make_planks"
+    },
+    {
+      "item": "minecraft:stripped_cherry_log"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:cherry_planks"
+  },
+  "tool_damage": 1
+}

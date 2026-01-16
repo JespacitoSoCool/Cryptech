@@ -1,0 +1,17 @@
+{
+  "type": "bwt:mill_stone",
+  "category": "misc",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:coal"
+      }
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "techreborn:coal_small_dust"
+    }
+  ]
+}

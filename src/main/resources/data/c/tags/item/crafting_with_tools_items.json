@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "cryptech:flint_axe",
+    "techreborn:ruby_axe",
+    "techreborn:sapphire_axe",
+    "techreborn:peridot_axe",
+    "techreborn:bronze_axe",
+    "cryptech:copper_axe",
+    "techreborn:omni_tool"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:string",
+    "bwt:hemp_fiber",
+    "cryptech:leather_sinew"
+  ]
+}

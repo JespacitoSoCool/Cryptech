@@ -1,0 +1,28 @@
+{
+  "type": "bwt:cauldron",
+  "category": "misc",
+  "group": "",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "btwr:creeper_oysters"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "techreborn:peridot_gem"
+      }
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "cryptech:peridot_ingot"
+    }
+  ]
+}

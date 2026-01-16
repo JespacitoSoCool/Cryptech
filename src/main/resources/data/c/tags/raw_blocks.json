@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "techreborn:raw_tin_storage_block",
+    "techreborn:raw_lead_storage_block",
+    "techreborn:raw_iridium_storage_block",
+    "techreborn:raw_tungsten_storage_block",
+    "oritech:raw_nickel_block",
+    "oritech:raw_platinum_block"
+  ]
+}

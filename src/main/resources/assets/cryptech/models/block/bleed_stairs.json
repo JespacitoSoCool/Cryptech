@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "cryptech:block/bleed_planks",
+    "side": "cryptech:block/bleed_planks",
+    "top": "cryptech:block/bleed_planks"
+  }
+}

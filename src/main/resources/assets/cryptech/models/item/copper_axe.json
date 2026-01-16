@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cryptech:item/material_tools/copper_axe"
+  }
+}

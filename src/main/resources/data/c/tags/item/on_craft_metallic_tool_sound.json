@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "techreborn:bronze_axe",
+    "techreborn:bronze_pickaxe",
+    "techreborn:bronze_shovel",
+    "techreborn:bronze_sword",
+    "techreborn:bronze_hoe",
+    "techreborn:ruby_axe",
+    "techreborn:ruby_pickaxe",
+    "techreborn:ruby_shovel",
+    "techreborn:ruby_sword",
+    "techreborn:ruby_hoe",
+    "techreborn:sapphire_axe",
+    "techreborn:sapphire_pickaxe",
+    "techreborn:sapphire_shovel",
+    "techreborn:sapphire_sword",
+    "techreborn:sapphire_hoe",
+    "techreborn:peridot_axe",
+    "techreborn:peridot_pickaxe",
+    "techreborn:peridot_shovel",
+    "techreborn:peridot_sword",
+    "techreborn:peridot_hoe",
+    "cryptech:copper_axe",
+    "cryptech:copper_pickaxe",
+    "cryptech:copper_shovel",
+    "cryptech:copper_sword",
+    "cryptech:copper_hoe",
+    "techreborn:omni_tool"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "bwt:scoured_leather" },
+    { "tag": "cryptech:knives" }
+  ],
+  "result": {
+    "item": "btwr:leather_scoured_cut",
+    "count": 2
+  }
+}

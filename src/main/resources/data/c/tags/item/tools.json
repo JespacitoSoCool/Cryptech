@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "cryptech:flint_axe",
+    "cryptech:shovel_axe",
+    "cryptech:copper_sword",
+    "cryptech:copper_pickaxe",
+    "cryptech:copper_axe",
+    "cryptech:copper_shovel",
+    "cryptech:copper_hoe",
+    "#cryptech:knives"
+  ]
+}

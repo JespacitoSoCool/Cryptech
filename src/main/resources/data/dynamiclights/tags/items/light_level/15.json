@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "self_sustainable:crude_torch_lit",
+    "self_sustainable:crude_torch_smoulder"
+  ]
+}

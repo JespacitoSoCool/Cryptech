@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C  ",
+    "S  ",
+    "S  "
+  ],
+  "key": {
+    "C": {"item":"minecraft:copper_ingot"},
+    "S": {"item":"minecraft:stick"}
+  },
+  "result": {
+    "item": "cryptech:copper_shovel",
+    "count": 1
+  }
+}

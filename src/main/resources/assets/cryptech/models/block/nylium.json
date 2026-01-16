@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "cryptech:block/nylium_bottom",
+    "particle": "cryptech:block/nylium_bottom",
+    "side": "cryptech:block/nylium_side",
+    "top": "cryptech:block/nylium_top"
+  }
+}

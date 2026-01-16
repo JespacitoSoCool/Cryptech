@@ -1,0 +1,36 @@
+{
+  "type": "bwt:stoked_crucible",
+  "category": "blocks",
+  "group": "",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "cryptech:gem_ingots"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "tag": "c:ingots/steel"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      }
+    },
+    {
+      "count": 5,
+      "ingredient": {
+        "tag": "c:dusts/quartz"
+      }
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "btwr:diamond_ingot"
+    }
+  ]
+}

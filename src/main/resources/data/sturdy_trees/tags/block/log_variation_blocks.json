@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cryptech:log_rubber_spike",
+    "cryptech:log_rubber_chewed",
+    "cryptech:log_rubber_stripped"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "N",
+    "S",
+    " "
+  ],
+  "key": {
+    "N": {"item":"cryptech:sapphire_ingot"},
+    "S": {"item":"minecraft:stick"}
+  },
+  "result": {
+    "item": "cryptech:sapphire_knife",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "bwt:kiln",
+  "category": "misc",
+  "cookingTime": 1,
+  "drops": [
+    {
+      "count": 9,
+      "id": "techreborn:platinum_ingot"
+    }
+  ],
+  "ingredient": {
+    "block": "oritech:raw_nickel_block"
+  }
+}

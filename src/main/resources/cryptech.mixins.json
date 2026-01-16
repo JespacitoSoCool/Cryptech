@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.jespacito.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "StraightTrunkPlacerMixin",
+    "StumpBlockMixin",
+    "TreeBreakHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

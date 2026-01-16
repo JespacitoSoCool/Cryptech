@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "cryptech:congelated_water",
+    "cryptech:fleshstone",
+    "cryptech:nylium",
+    "cryptech:blight",
+    "cryptech:artery",
+    "cryptech:bleed_leaves",
+    "cryptech:bleed_log",
+    "cryptech:bleed_planks",
+    "cryptech:bleed_trapdoor",
+    "cryptech:bleed_slab",
+    "cryptech:bleed_stairs",
+    "cryptech:bleed_pressure_plate",
+    "cryptech:bleed_button",
+    "cryptech:bleed_fence",
+    "cryptech:bleed_fence_gate",
+    "cryptech:tendon"
+  ]
+}

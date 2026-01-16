@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "techreborn:ruby_pickaxe",
+    "techreborn:peridot_pickaxe",
+    "techreborn:sapphire_pickaxe",
+    "techreborn:bronze_pickaxe",
+    "techreborn:basic_drill",
+    "cryptech:copper_pickaxe"
+  ]
+}
